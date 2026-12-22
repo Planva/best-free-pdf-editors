@@ -2,6 +2,9 @@
 
 *Maintained by the Pdfable team. We build Pdfable (pdfable.app), which is on this list. Every tool was checked against the same criteria: can it edit existing text, does it keep the layout, does it require an upload or an account.*
 
+Site: <https://pdfable.app/best-free-pdf-editors/><br>
+How we test: <https://pdfable.app/how-we-test/>
+
 Reviewed December 22, 2026. We checked the publishers’ documentation for the workflows below. Layout notes describe how each tool handles the page and what to inspect after export. Only the Pdfable example below reports our own file test. Tools are alphabetical, with our editor last.
 
 ## Compare 10 free PDF editors
@@ -34,7 +37,7 @@ Use a fictional invoice. Place a contact email immediately below a four-line add
 
 We edited the existing email line locally in the browser. The new email was selectable in the exported PDF, the old email was gone from extracted text, and the four address lines kept their positions. That result applies to the sample invoice. Scans need OCR, and similar letters and digits can be hard to distinguish even at 300 dpi.
 
-The sample PDFs and before-and-after screenshots are available under **How we test** on the site linked in the Pdfable row.
+Use the **How we test** link above to download the sample PDFs and compare the before-and-after screenshots.
 
 ## Corrections
 
