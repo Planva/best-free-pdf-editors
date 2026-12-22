@@ -1,43 +1,41 @@
 # Best Free PDF Editors
 
-A guide to 10 tools for fixing text, filling forms, marking up pages and rearranging files. Pick the row that matches the change you want to make.
+*Maintained by the Pdfable team. We build [Pdfable (pdfable.app)](https://pdfable.app/), which is on this list. Every tool was checked against the same criteria: can it edit existing text, does it keep the layout, does it require an upload or an account.*
 
-Maintained by [Pdfable](https://pdfable.app/), one of the tools listed here. Last reviewed December 22, 2026. The links in the table go to the publishers’ own documentation or product pages. We provide a reproducible example for Pdfable. We haven’t run a head-to-head benchmark of all ten tools.
+Reviewed December 22, 2026. We checked the publishers’ documentation for the workflows below. Layout notes describe how each tool handles the page and what to inspect after export. Only the Pdfable example below reports our own file test. Tools are alphabetical, with our editor last.
 
-## Which editor fits the job?
+## Compare 10 free PDF editors
 
-“Free” means you can complete the task in the middle column without buying a plan. The last column explains the relevant limit or what to check before you start.
+“Existing text” means changing words already on the page. A new text box, a filled form field and a handwritten note are different operations. Prices below cover the listed free workflow. “Local” means you can do that task on a local file without uploading the PDF.
 
-| Editor | Free task | What to know |
-| --- | --- | --- |
-| [Pdfable](https://pdfable.app/) | Change existing text on a single line in a browser | The file stays on your device. [One edit and export per day, up to 10 MB](https://pdfable.app/price/), with no account needed. |
-| [Sejda PDF Editor](https://www.sejda.com/pdf-editor) | Change existing text or add a link | The web editor uploads the file. It lists a 200-page limit, 50 MB per file and three tasks per hour. |
-| [PDFgear Desktop](https://www.pdfgear.com/pdf-editor-reader/) | Replace wording in an existing text box | Use the installed app for this task. Its [online editor](https://www.pdfgear.com/edit-pdf/) adds text boxes. |
-| [Firefox](https://support.mozilla.org/en-US/kb/view-pdf-files-firefox-or-choose-another-viewer) | Fill interactive fields, tick boxes and highlight passages | Open in the built-in viewer and download the completed copy. |
-| [Apple Preview](https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac) | Mark up a page on a Mac | Preview can add a text box or a note. The existing page text stays in place. |
-| [Adobe Acrobat online](https://www.adobe.com/acrobat/online/pdf-editor.html) | Add a comment, fill a form or sign | The free web tool covers these tasks. Check the plan before changing existing wording. |
-| [Smallpdf](https://smallpdf.com/edit-pdf) | Highlight a paragraph or add a sticky note | Direct editing of existing text requires Pro. |
-| [iLovePDF](https://www.ilovepdf.com/blog/how-to-edit-pdf) | Insert an image or arrange shapes on a page | Choose the object tools to place a logo. Content Editor handles existing text separately. |
-| [Xournal++](https://xournalpp.github.io/guide/pdfs/) | Handwrite notes over lecture slides | Keep the editable journal alongside the original PDF. Export a PDF for sharing. |
-| [PDF24 Creator](https://tools.pdf24.org/en/creator) | Merge or split documents offline on Windows | Install Creator to keep files on the PC. The web tools are a separate option. |
+| Tool and source | Existing text in the free workflow | Layout check | Upload / account | Price and free allowance |
+| --- | --- | --- | --- | --- |
+| [Adobe Acrobat online](https://www.adobe.com/acrobat/online/pdf-editor.html) | No. Add comments, text boxes or a signature. | Markup sits over the page. Check that it clears the print underneath. | Upload. Sign in for the documented comment and download workflow. | $0 for [comments, filling and signing](https://helpx.adobe.com/document-cloud/faq/try-acrobat-online-services.html). Body text editing is paid. |
+| [Apple Preview](https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac) | No. Use Markup on a Mac. | The words underneath a note stay in place. | Local. No account for markup. | Included with macOS. No daily markup quota listed. |
+| [Firefox](https://support.mozilla.org/en-US/kb/view-pdf-files-firefox-or-choose-another-viewer) | No. Fill interactive fields or add text and highlights. | Check that long answers fit inside the form fields. | Local. No account for local files. | $0. No daily form limit listed. |
+| [iLovePDF](https://www.ilovepdf.com/blog/how-to-edit-pdf) | Yes, through Content Editor for editable text. | Check the line breaks and font after replacing a phrase. | [Web upload](https://www.ilovepdf.com/help/privacy). [No account to start](https://www.ilovepdf.com/blog/edit-pdf-without-adobe-acrobat-ilovepdf). | [Basic is free](https://www.ilovepdf.com/pricing). Edit PDF accepts one file per task, up to 100 MB. |
+| [PDF24 Creator](https://tools.pdf24.org/en/creator) | No text replacement in the merge and split tools. | These operations move whole pages. Check order and orientation. | Local Windows app. No account for offline use. | $0, including business use. No usage cap. |
+| [PDFgear Desktop](https://www.pdfgear.com/pdf-editor-reader/) | Yes. Use the installed editor to change text. | Check the font size and wrapping inside the text box. | Local editing. [No sign-up](https://www.pdfgear.com/edit-pdf/). | $0. No daily desktop editing quota listed. |
+| [Sejda PDF Editor](https://www.sejda.com/pdf-editor) | Yes. Select text to replace it. | Inspect line endings and any substituted fonts. | Web upload. No login step in the published free guide. | $0 for up to 3 tasks per hour, 200 pages or 50 MB per file. |
+| [Smallpdf](https://smallpdf.com/edit-pdf) | No on Free. Direct text editing requires Pro. | Check the placement of new text and images over the page. | Upload. The editor FAQ describes a free account. | $0 for markup. The [free plan](https://smallpdf.com/pricing) limits downloads without stating a fixed count. |
+| [Xournal++](https://xournalpp.github.io/guide/pdfs/) | No. Write on the PDF as a background. | Keep the journal for later changes. Exported ink is flattened. | Local. No account for handwritten notes. | [Free and open source](https://xournalpp.github.io/). No daily annotation quota listed. |
+| Pdfable | Yes. Select an editable line and replace the original words. | In our invoice test, the four lines above the edit stayed put. Longer text can wrap. | Local in the browser. No account for the free export. | $0 for one edit and export a day, up to 10 MB. |
 
-## Can the editor replace a line of text?
+## Try the same one-line edit
 
-Imagine an invoice with the wrong sales email. A text box can make the page look right while the old email is still searchable. Try this check before committing to an editor.
+Use a fictional invoice. Place a contact email immediately below a four-line address, then export it to a text-based PDF.
 
-1. Download the [sample invoice](https://pdfable.app/test-files/2026-12-22/originals/invoice.pdf). It contains fictional data.
-2. Open it in your chosen editor. Replace `sales@example.org` with `team@example.org` on the existing line.
-3. Export a copy and open it in another PDF viewer. Search for both addresses. The new address should appear once and the old one should be absent.
-4. Check the four lines above it for movement. Copy the edited line into a plain text field to check what the PDF actually contains.
+1. Open the PDF and select the existing email line. Change `sales@example.org` to `team@example.org`.
+2. Export and reopen the file in a second viewer. Search for both addresses. The new one should appear once and the old one should be absent.
+3. Compare the four lines above the edit at the same zoom. Look for an extra indent, uneven gaps or a line that now touches the next section.
+4. Try a longer replacement. Normal wrapping is fine. Missing words, overlaps and unexplained changes in spacing are worth reporting.
 
-### What Pdfable did
+### What we found in Pdfable
 
-[Pdfable](https://pdfable.app/) processes the PDF locally in the browser. In this example we selected the email line by itself and edited the original text. The four lines above it kept their positions. A longer replacement can wrap, and a scanned page may need OCR first.
+We edited the existing email line locally in the browser. The new email was selectable in the exported PDF, the old email was gone from extracted text, and the four address lines kept their positions. That result applies to the sample invoice. Scans need OCR, and similar letters and digits can be hard to distinguish even at 300 dpi.
 
-[Exported invoice](https://pdfable.app/test-files/2026-12-22-r2/edited/edit-existing-text.pdf) · [Before and after screenshots](https://pdfable.app/how-we-test/#edit-existing-text) · [Local processing check and its scope](https://pdfable.app/how-we-test/#network)
-
-For more examples, read [Best Free PDF Editors on Pdfable](https://pdfable.app/best-free-pdf-editors/). The [scan comparison](https://pdfable.app/how-we-test/#scan-packing-hd) shows why similar letters and numbers can still cause trouble on a clear scan.
+The sample PDFs and before-and-after screenshots are available under **How we test** on the site linked above.
 
 ## Corrections
 
-If a free feature or limit changes, [open an issue](https://github.com/Planva/best-free-pdf-editors/issues) with the tool name, platform, date and an official source. Please use fictional examples and leave personal documents out of public issues.
+[Open an issue](https://github.com/Planva/best-free-pdf-editors/issues) with the tool, platform, date and a link to the publisher’s documentation. For a layout problem, include the steps and a fictional sample. Keep personal documents out of public issues.
