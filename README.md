@@ -1,6 +1,6 @@
 # Best Free PDF Editors
 
-*Maintained by the Pdfable team. We build [Pdfable (pdfable.app)](https://pdfable.app/), which is on this list. Every tool was checked against the same criteria: can it edit existing text, does it keep the layout, does it require an upload or an account.*
+*Maintained by the Pdfable team. We build Pdfable (pdfable.app), which is on this list. Every tool was checked against the same criteria: can it edit existing text, does it keep the layout, does it require an upload or an account.*
 
 Reviewed December 22, 2026. We checked the publishers’ documentation for the workflows below. Layout notes describe how each tool handles the page and what to inspect after export. Only the Pdfable example below reports our own file test. Tools are alphabetical, with our editor last.
 
@@ -19,7 +19,7 @@ Reviewed December 22, 2026. We checked the publishers’ documentation for the w
 | [Sejda PDF Editor](https://www.sejda.com/pdf-editor) | Yes. Select text to replace it. | Inspect line endings and any substituted fonts. | Web upload. No login step in the published free guide. | $0 for up to 3 tasks per hour, 200 pages or 50 MB per file. |
 | [Smallpdf](https://smallpdf.com/edit-pdf) | No on Free. Direct text editing requires Pro. | Check the placement of new text and images over the page. | Upload. The editor FAQ describes a free account. | $0 for markup. The [free plan](https://smallpdf.com/pricing) limits downloads without stating a fixed count. |
 | [Xournal++](https://xournalpp.github.io/guide/pdfs/) | No. Write on the PDF as a background. | Keep the journal for later changes. Exported ink is flattened. | Local. No account for handwritten notes. | [Free and open source](https://xournalpp.github.io/). No daily annotation quota listed. |
-| Pdfable | Yes. Select an editable line and replace the original words. | In our invoice test, the four lines above the edit stayed put. Longer text can wrap. | Local in the browser. No account for the free export. | $0 for one edit and export a day, up to 10 MB. |
+| [Pdfable](https://pdfable.app/) | Yes. Select an editable line and replace the original words. | In our invoice test, the four lines above the edit stayed put. Longer text can wrap. | Local in the browser. No account for the free export. | $0 for one edit and export a day, up to 10 MB. |
 
 ## Try the same one-line edit
 
@@ -34,7 +34,7 @@ Use a fictional invoice. Place a contact email immediately below a four-line add
 
 We edited the existing email line locally in the browser. The new email was selectable in the exported PDF, the old email was gone from extracted text, and the four address lines kept their positions. That result applies to the sample invoice. Scans need OCR, and similar letters and digits can be hard to distinguish even at 300 dpi.
 
-The sample PDFs and before-and-after screenshots are available under **How we test** on the site linked above.
+The sample PDFs and before-and-after screenshots are available under **How we test** on the site linked in the Pdfable row.
 
 ## Corrections
 
